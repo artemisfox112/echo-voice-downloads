@@ -2,7 +2,7 @@
 
 **Актуальная версия: [1.11.3](https://github.com/artemisfox112/echo-voice-downloads/releases/tag/v1.11.3)** · 5 декабря 2026 года (МСК)
 
-[Скачать Echo Voice](https://github.com/artemisfox112/echo-voice-downloads/releases/latest) · [Официальный сайт](https://echo-voice-production.up.railway.app/)
+[Скачать Echo Voice](https://github.com/artemisfox112/echo-voice-downloads/releases/latest) · [Официальный сайт](https://echo-voice-site.pages.dev/) · [Веб-клиент](https://echo-voice-production.up.railway.app/)
 
 Здесь собраны новые возможности и заметные исправления. Некоторые улучшения интерфейса появляются в уже установленном Echo без переустановки.
 
