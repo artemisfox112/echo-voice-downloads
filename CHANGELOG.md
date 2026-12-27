@@ -1,10 +1,24 @@
 # Echo Voice — история обновлений
 
-**Актуальная версия: [1.16.6](https://github.com/artemisfox112/echo-voice-downloads/releases/tag/v1.16.6)** · 24 декабря 2026 года (МСК)
+**Актуальная версия: [1.16.7](https://github.com/artemisfox112/echo-voice-downloads/releases/tag/v1.16.7)** · 27 декабря 2026 года (МСК)
 
-[Скачать Echo Voice](https://github.com/artemisfox112/echo-voice-downloads/releases/latest) · [Официальный сайт](https://echo-voice-site.pages.dev/) · [Веб-клиент](https://echo-voice-production.up.railway.app/)
+[Скачать Echo Voice](https://github.com/artemisfox112/echo-voice-downloads/releases/latest) · [Официальный сайт](https://echo-voice-site.pages.dev/) · [Веб-клиент](https://echo-voice-site.pages.dev/open/)
 
 Здесь собраны новые возможности и заметные исправления. В браузере обнови страницу, а в Windows установи последнюю версию Echo.
+
+---
+
+## 1.16.7 — Быстрее в комнату
+
+*27 декабря 2026 (МСК) · [Страница выпуска](https://github.com/artemisfox112/echo-voice-downloads/releases/tag/v1.16.7)*
+
+- После входа ты быстрее услышишь друзей. Если связь прервётся, Echo попробует восстановить её.
+- Если приглашение не открылось в браузере, вставь ссылку или код на вкладке «Войти в комнату».
+- Если гарнитура недоступна, Echo войдёт без микрофона. Горячие клавиши работают и в режиме прослушивания.
+- Если один зритель не смог подключиться к показу экрана, остальные могут смотреть дальше.
+- В меню и в комнате на карточках копится снег. Смахни его мышью или зажми левую кнопку и скатай снежок.
+
+Если у друга старая версия Echo и ссылка не открывается, отправь ему код комнаты.
 
 ---
 
